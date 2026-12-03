@@ -6,7 +6,7 @@
 **Helping students turn complex ideas into clear, confident academic work.**
 
 [![Email](https://img.shields.io/badge/Email-verbolytix%40gmail.com-315d49?style=flat-square&logo=gmail&logoColor=white)](mailto:verbolytix@gmail.com)
-[![Website](https://img.shields.io/badge/Portfolio-Visit%20website-315d49?style=flat-square&logo=googlechrome&logoColor=white)](https://verbolytix.github.io/verbolytix-portfolio/)
+[![Website](https://img.shields.io/badge/Portfolio-Visit%20website-315d49?style=flat-square&logo=googlechrome&logoColor=white)](https://verbolytix.github.io/)
 [![Phone](https://img.shields.io/badge/Phone-%2B91%2086172%2060053-315d49?style=flat-square&logo=whatsapp&logoColor=white)](tel:+918617260053)
 
 </div>
